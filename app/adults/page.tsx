@@ -1,0 +1,9 @@
+import Link from "next/link";
+import { ArrowRight, BookHeart, Clock3, HandHeart, Users } from "lucide-react";
+import { Reveal } from "@/components/Reveal";
+
+export default function AdultsPage() {
+  return <><section className="page-hero adults-hero"><div className="shell"><Reveal><span className="eyebrow light">Adults ministry</span><h1>Deep roots.<br /><em>Open hearts.</em></h1><p>Find people to walk with, truth to live by, and meaningful ways to serve.</p></Reveal></div></section>
+  <section className="section shell"><Reveal className="section-heading left"><span className="eyebrow">Your Sabbath at Azumini</span><h2>Come as you are.</h2></Reveal><div className="schedule-grid"><Reveal className="schedule-card"><Clock3 /><span>9:00 AM</span><h3>Sabbath School</h3><p>Small-group Bible study and conversation for every stage of faith.</p></Reveal><Reveal delay={100} className="schedule-card featured"><Clock3 /><span>11:00 AM</span><h3>Divine Service</h3><p>Worship, prayer and a message grounded in Scripture.</p></Reveal><Reveal delay={200} className="schedule-card"><Clock3 /><span>4:00 PM</span><h3>Afternoon Fellowship</h3><p>Youth, music, study and community programmes.</p></Reveal></div></section>
+  <section className="soft-section"><div className="shell ministry-grid"><Reveal><span className="eyebrow">Find your place</span><h2>Church happens in community.</h2><p>Connect beyond the main service through Bible study, prayer, service and fellowship.</p><Link className="button primary" href="/live">Join online <ArrowRight size={18} /></Link></Reveal><Reveal className="ministry-list"><div><Users /><h3>Small groups</h3><p>Study, pray, and grow with people who know your name.</p></div><div><BookHeart /><h3>Bible & prayer</h3><p>Build a steady rhythm of Scripture and shared prayer.</p></div><div><HandHeart /><h3>Community service</h3><p>Put faith into action across Azumini and beyond.</p></div></Reveal></div></section></>;
+}
