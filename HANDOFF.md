@@ -1,6 +1,6 @@
 # SDA Church Azumini — engineering handoff
 
-Last updated: 2026-12-25
+Last updated: 2026-12-27
 
 This document is for the next engineer/Codex account picking up the Seventh-day Adventist Church Azumini website. It describes the current implementation, the important product decisions, and the work still needed before calling the project production-ready.
 
@@ -8,7 +8,7 @@ This document is for the next engineer/Codex account picking up the Seventh-day 
 
 The app is a Next.js 15 + React 19 + TypeScript project using Tailwind v4/PostCSS and MongoDB. It is a church website with separate Adults, Kids, Archive, Live and secure admin experiences.
 
-The code currently exists in the workspace, but this checkout does **not** contain Git metadata. `git status` returns “not a git repository,” so no commits or pushes have been made from this workspace yet. Start by initializing or cloning the real remote repository before creating commits.
+Git history has now been initialized on `main` with focused foundation, public-site, kids, archive, admin/security and Railway operations commits. No remote is configured yet, so the next step is to add the project’s GitHub remote and push `main`.
 
 The most recent local verification completed successfully:
 
@@ -181,4 +181,3 @@ Before each commit, run `npm run typecheck`; run `npm run build` before the fina
 - `components/AdminDashboard.tsx` — admin UI
 - `app/globals.css` — design system and responsive styling
 - `.env.example` — environment variable template
-
